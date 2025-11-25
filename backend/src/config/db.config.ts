@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import * as env from "../constants/env";
+import * as env from "../constants/env.constants";
 const connectDb = async () => {
   try {
     const connectedDb = await mongoose.connect(env.MONGODB_URI);
